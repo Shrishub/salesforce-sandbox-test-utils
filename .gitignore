@@ -1,0 +1,15 @@
+# Salesforce cache and local config
+.sfdx/
+.sf/
+.localdevserver/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
